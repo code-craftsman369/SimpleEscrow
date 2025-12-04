@@ -64,7 +64,7 @@ SimpleEscrow
 
 **Tatsu**  
 GitHub: [@code-craftsman369](https://github.com/code-craftsman369)  
-Twitter: [@web3_builder369](https://twitter.com/web3_builder369)
+X: [@web3_builder369](https://twitter.com/web3_builder369)
 
 ## 📄 License
 
